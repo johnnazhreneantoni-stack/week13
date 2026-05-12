@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Koryo Taekwondo Academy | Advanced</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #000;
+            color: #fff;
+            padding: 30px;
+            text-align: center;
+            border-bottom: 5px solid #d32f2f;
+        }
+
+        /* 1. FLEX DIRECTION: Layout changes from row (desktop) to column (mobile) */
+        .main-wrapper {
+            display: flex;
+            flex-direction: row; /* Sidebar and Content side-by-side */
+            gap: 20px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* 2. FLEX GROW: The course list takes up all available space */
+        .course-section {
+            flex-grow: 1; 
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .sidebar {
+            flex: 0 0 250px; /* Sidebar stays exactly 250px wide */
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* 3. ORDER: Moves the 'Featured Class' to the front visually */
+        .featured {
+            order: -1; 
+            background-color: #fff3f3 !important;
+            border: 2px solid #d32f2f !important;
+        }
+
+        .card {
+            flex: 1 1 280px; 
+            background-color: #fff;
+            border-left: 8px solid #000;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .card h3 { color: #d32f2f; margin-top: 0; }
+        .sidebar h4 { border-bottom: 2px solid #d32f2f; padding-bottom: 5px; }
+
+        /* Responsive Adjustment */
+        @media (max-width: 800px) {
+            .main-wrapper { flex-direction: column; }
+            .sidebar { order: 2; } /* Moves sidebar below content on phones */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>KORYO ACADEMY DASHBOARD</h1>
+    </header>
+
+    <div class="main-wrapper">
+        <aside class="sidebar">
+            <h4>Academy Status</h4>
+            <p>🥋 <strong>Dojang:</strong> Open</p>
+            <p>🏆 <strong>Tournament:</strong> 15 Days Away</p>
+            <hr>
+            <h4>Instructor Message</h4>
+            <p>"Victory is not in never falling, but in rising every time we fall."</p>
+        </aside>
+
+        <section class="course-section">
+            
+            <div class="card featured">
+                <h3>⭐ Olympic Sparring</h3>
+                <p><strong>Session Type:</strong> Competition<br>Master high-speed kicks and tactical movement for tournaments.</p>
+            </div>
+
+            <div class="card">
+                <h3>Beginner Poomsae</h3>
+                <p><strong>Session Type:</strong> Foundation<br>Basic blocks, stances, and the first three Taegeuk forms.</p>
+            </div>
+
+            <div class="card">
+                <h3>Black Belt Elite</h3>
+                <p><strong>Session Type:</strong> Specialty<br>Advanced weapons and high-level forms for senior ranks.</p>
+            </div>
+
+            <div class="card">
+                <h3>Hos
+
+    
+    
+</body>
+</html>

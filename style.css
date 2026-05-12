@@ -1,0 +1,98 @@
+    <style>
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            flex-direction: column; 
+            /* This ensures the body takes up at least the full height of the screen */
+            min-height: 100vh; 
+            background-color: #f4f4f4;
+        }
+
+        /* 2. HEADER */
+        .header {
+            background-color: #000;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            border-bottom: 5px solid #d32f2f;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        /* 3. MIDDLE SECTION (Pushes Footer Down) */
+        .page {
+            display: flex;
+            flex-direction: row; 
+            /* flex-grow: 1 makes this area expand to fill all empty space */
+            flex-grow: 1; 
+            align-items: flex-start;
+        }
+
+        /* 4. SIDEBAR & LOGO */
+        .asidebar {
+            width: 250px;
+            flex-shrink: 0;
+            padding: 20px;
+            background-color: #fff;
+            display: flex;
+            flex-direction: column;
+            border-right: 1px solid #ddd;
+            min-height: 100%; /* Ensures sidebar matches content height */
+        }
+
+        .asidebar img {
+            width: 180px; /* Logo Size Fix */
+            height: auto;
+            margin-bottom: 20px;
+        }
+
+        .asidebar h3 {
+            margin: 5px 0;
+            font-size: 1rem;
+            color: #333;
+            border-left: 3px solid #d32f2f;
+            padding-left: 10px;
+        }
+
+        /* 5. MAIN CONTENT */
+        .main {
+            flex-grow: 1;
+            padding: 40px;
+        }
+
+        .card-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .card {
+            flex: 1 1 200px;
+            background-color: #000;
+            color: white;
+            padding: 30px 15px;
+            text-align: center;
+            border-radius: 5px;
+            border-bottom: 4px solid #d32f2f;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        /* 6. FOOTER AT THE BOTTOM */
+        .footer {
+            background-color: #000;
+            color: #888;
+            text-align: center;
+            padding: 20px;
+            border-top: 5px solid #d32f2f;
+        }
+        </style>
